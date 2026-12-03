@@ -1,67 +1,27 @@
-# RPG Character Tracker - Sprint 1
+# RPG Character Tracker
 
-This is a simple Python program for keeping track of RPG characters and their hit points (HP). You can create characters, view their information, and change their HP when they take damage or get healed.
+A simple terminal program for creating RPG characters, tracking HP, XP and inventory, rolling dice, and linking a moderated character image.
 
-The program uses a separate microservice to calculate HP changes.
+## Setup
 
-## Project Files
+Open this folder in PyCharm. In the terminal run `python -m pip install -r requirements.txt`.
 
-- `main.py` - Runs the character tracker and its menu.
-- `hp_service.py` - Calculates damage and healing.
-- `requirements.txt` - Lists the Python package needed for the project.
+Run each service in its own terminal or PyCharm run window:
 
-## How to Set It Up
+- `python hp/hp_service.py` (5555)
+- `python xp/xp_service.py` (5556)
+- `python inventory/inventory_service.py` (5557)
+- `python rng/app.py` (5002)
+- `python main.py` (the tracker)
 
-1. Open the project in PyCharm.
-2. Open the terminal and enter:
+The first three services use ZeroMQ and JSON. RNG uses HTTP and JSON. The tracker saves characters to characters.json after each completed menu action. Keep this file private and back it up. Item names are case-sensitive. XP thresholds are entered by the user; checking a level does not reset XP or change a level automatically.
 
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
+## Character images
 
-   If that doesn't work on Windows, try `py -m pip install -r requirements.txt`.
+Use your teammate's original content moderator project separately. Follow its README to configure Sightengine credentials and run `uv sync` and `uv run uvicorn main:app --port 8001` in that project. No moderator files are changed or included here. The tracker sends multipart fields image and age_group to POST /moderate. Only an explicit successful approval for the selected audience links the local file path. Images are not copied or displayed in the terminal. Keep the original file in place. Rejected, review, or failed requests do not replace the previous image. The moderator is incomplete (nudity detection is TODO), so approval is not a guarantee of age suitability. Images are sent to Sightengine only after confirmation.
 
-## How to Run It
+## Testing
 
-1. Run `hp_service.py` first and leave it running.
-2. Run `main.py` in another run window.
-3. Use the menu to create a character, view a character, or update HP.
-4. When you're done, exit the main program and stop the microservice with Ctrl+C.
+With the HP, XP and inventory services running, run `python test_tracker.py`. For RNG, start its service and run the tracker dice option. For images, start the moderator and try an approved and rejected image using the menu. Verify a rejected image does not replace an existing link. Stop a service and verify the tracker reports an error rather than changing the character. Restart the tracker and verify saved characters remain.
 
-Both programs need to be running for damage and healing to work.
-
-## How the Microservice Works
-
-The main program sends the character's current HP, maximum HP, and the amount of damage or healing to `hp_service.py`. The microservice calculates the new HP and sends the result back.
-
-The programs communicate using ZeroMQ with JSON messages on `tcp://127.0.0.1:5555`.
-
-For example, if a character has 30 HP and takes 8 damage:
-
-Request:
-```json
-{"current_hp": 30, "max_hp": 30, "amount": 8, "action": "damage"}
-```
-
-Response:
-```json
-{"status": "success", "new_hp": 22}
-```
-
-## Testing the Program
-
-1. Create a character with 30 maximum HP.
-2. View the character to make sure the HP starts at 30/30.
-3. Try applying 8 damage. The preview should show 22 HP.
-4. Try changing the amount or switching between damage and healing.
-5. Apply an HP change, then use Undo to restore the previous HP.
-6. Exit and restart the program to check that the character list starts empty.
-
-## Other Notes
-
-- HP cannot go below 0 or above the character's maximum HP.
-- You can preview HP changes before applying them.
-- Characters are only saved while the program is running. They disappear when you exit.
-- This version uses a text menu instead of a graphical interface.
-
-If the HP service is unavailable, the main program stops waiting after about two seconds and leaves HP unchanged. Restart the service and try again.
+HP preview supports changing the amount, switching damage/healing, canceling, and undoing the applied change. B cancels input. Stop services with Ctrl+C.

@@ -2,5 +2,10 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/RNGMicroservice" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/hpMicroservice" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/inventoryMicroservice" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/osu-cs-361-content-moderator-main" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/xpMicroservice" vcs="Git" />
   </component>
 </project>
