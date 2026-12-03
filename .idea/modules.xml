@@ -3,7 +3,6 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/MainProject.iml" filepath="$PROJECT_DIR$/.idea/MainProject.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/osu-cs-361-content-moderator.iml" filepath="$PROJECT_DIR$/.idea/osu-cs-361-content-moderator.iml" />
     </modules>
   </component>
 </project>

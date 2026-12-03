@@ -4,32 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bef11650-4537-429e-bb45-91c7cb2ebe36" name="Changes" comment="V2.1">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="bef11650-4537-429e-bb45-91c7cb2ebe36" name="Changes" comment="V2.2">
+      <change beforePath="$PROJECT_DIR$/.idea/MainProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/MainProject.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/osu-cs-361-content-moderator.iml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RNGMicroservice/.idea/RNGMicroservice.iml" beforeDir="false" afterPath="$PROJECT_DIR$/RNGMicroservice/.idea/RNGMicroservice.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RNGMicroservice/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/RNGMicroservice/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RNGMicroservice/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/RNGMicroservice/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RNGMicroservice/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/RNGMicroservice/RNG.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hpMicroservice/.idea/hpMicroservice.iml" beforeDir="false" afterPath="$PROJECT_DIR$/hpMicroservice/.idea/hpMicroservice.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hpMicroservice/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hpMicroservice/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/inventoryMicroservice/.idea/inventoryMicroservice.iml" beforeDir="false" afterPath="$PROJECT_DIR$/inventoryMicroservice/.idea/inventoryMicroservice.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/inventoryMicroservice/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/inventoryMicroservice/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/inventoryMicroservice/inventory_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/inventoryMicroservice/inventory_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/.env.example" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/.idea/osu-cs-361-content-moderator-main.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/test.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/test_microservice.py" beforeDir="false" afterPath="$PROJECT_DIR$/osu-cs-361-content-moderator-main/test_microservice.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xpMicroservice/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xpMicroservice/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xpMicroservice/.idea/xpMicroservice.iml" beforeDir="false" afterPath="$PROJECT_DIR$/xpMicroservice/.idea/xpMicroservice.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xpMicroservice/xp_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/xpMicroservice/xp_service.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +39,65 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000053419096" />
+      <entry key="MS500" value="1.0237448685193522" />
+      <entry key="S2" value="1.5861785923197447" />
+      <entry key="S5" value="2.303149407554626" />
+      <entry key="S10" value="3.1190738093513386" />
+      <entry key="S30" value="4.880084282334284" />
+      <entry key="S60" value="5.767546126180237" />
+      <entry key="M2" value="6.332590679313944" />
+      <entry key="M5" value="6.750346236844393" />
+      <entry key="M10" value="7.033240779268953" />
+      <entry key="M15" value="7.218303413314228" />
+      <entry key="M30" value="7.512221085471839" />
+      <entry key="H1" value="7.724427409354241" />
+      <entry key="H2" value="7.853109003841871" />
+      <entry key="H4" value="7.924110915939874" />
+      <entry key="D1" value="7.986997214542603" />
+      <entry key="W1" value="7.998133569403429" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9330329936179261" />
+      <entry key="MS500" value="1.0061439304430766" />
+      <entry key="S2" value="1.564095877431799" />
+      <entry key="S5" value="2.2870439037353947" />
+      <entry key="S10" value="3.1074183820920926" />
+      <entry key="S30" value="4.874013129432699" />
+      <entry key="S60" value="5.764005473756166" />
+      <entry key="M2" value="6.33066389670694" />
+      <entry key="M5" value="6.749529710814126" />
+      <entry key="M10" value="7.0328166637525475" />
+      <entry key="M15" value="7.218013658022847" />
+      <entry key="M30" value="7.5120706077117365" />
+      <entry key="H1" value="7.724350142600346" />
+      <entry key="H2" value="7.853069754850687" />
+      <entry key="H4" value="7.924091121513426" />
+      <entry key="D1" value="7.986993890378985" />
+      <entry key="W1" value="7.998133093888013" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5,
   &quot;fromUser&quot;: false
@@ -64,22 +107,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/PycharmProjects/CS361/MainProject&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.main.executor": "Run",
+    "Python.service_client.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/PycharmProjects/CS361/MainProject",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable"
   }
-}</component>
+}]]></component>
   <component name="PyConsoleOptionsProvider">
     <option name="myPythonConsoleState">
       <console-settings module-name="MainProject" is-module-sdk="true">
@@ -88,7 +134,7 @@
       </console-settings>
     </option>
   </component>
-  <component name="RunManager" selected="Python.hp_service">
+  <component name="RunManager" selected="Python.main">
     <configuration name="hp_service" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="MainProject" />
       <option name="ENV_FILES" value="" />
@@ -118,16 +164,14 @@
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="SDK_NAME" value="Python 3.10" />
+      <option name="WORKING_DIRECTORY" value="D:\PycharmProjects\CS361\MainProject" />
       <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="false" />
+      <option name="ADD_SOURCE_ROOTS" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -137,8 +181,39 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="service_client" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="MainProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.10" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/service_client.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.main" />
+      <item itemvalue="Python.hp_service" />
+      <item itemvalue="Python.service_client" />
+    </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.service_client" />
         <item itemvalue="Python.hp_service" />
       </list>
     </recent_temporary>
@@ -194,7 +269,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796066121560</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="V2.2">
+      <option name="closed" value="true" />
+      <created>1796330555210</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796330555210</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -215,14 +298,15 @@
     <MESSAGE value="Test1" />
     <MESSAGE value="Test2" />
     <MESSAGE value="V2.1" />
-    <option name="LAST_COMMIT_MESSAGE" value="V2.1" />
+    <MESSAGE value="V2.2" />
+    <option name="LAST_COMMIT_MESSAGE" value="V2.2" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/main.py</url>
-          <line>191</line>
+          <line>255</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>

@@ -3,9 +3,17 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/xpMicroservice/venv/Lib/site-packages/pip/_vendor" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/RNGMicroservice" />
       <excludeFolder url="file://$MODULE_DIR$/RNGMicroservice/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/RNGMicroservice/venv" />
+      <excludeFolder url="file://$MODULE_DIR$/hpMicroservice" />
+      <excludeFolder url="file://$MODULE_DIR$/inventoryMicroservice" />
       <excludeFolder url="file://$MODULE_DIR$/inventoryMicroservice/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/osu-cs-361-content-moderator-main" />
+      <excludeFolder url="file://$MODULE_DIR$/osu-cs-361-content-moderator-main/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/xpMicroservice" />
       <excludeFolder url="file://$MODULE_DIR$/xpMicroservice/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/xpMicroservice/venv" />
     </content>
     <orderEntry type="jdk" jdkName="Python 3.10" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
